@@ -6,16 +6,16 @@ Project 2: Build a deployable Streamlit dashboard using cleaned campus transport
 
 Project 3: Help quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You'll work with a research scientist at Shatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty model. 
 
-Johnathan, Diego, Travis, Devin
+Johnathan, Diego, Travis, Devon
 
 Draft Timeline:
 Week 1:
 - Draft Questions to ask 'The Worm Guy' and Recology about accepting waste, ideal waste for them to receive, and how they have experienced our waste. (Travis and Johnathan)
-- Draft Schema for a database. (Devin and Diego)
+- Draft Schema for a database. (Devon and Diego)
 - Chose a methane calculation metric (Johnathan)
 Week 2:
 - Conduct a trash audit (Everyone)
-- Build database (Diego and Devin)
+- Build database (Diego and Devon)
 - Input Data (Diego and Devin)
 - Talk to Vendors (Travis)
 Week 3:
